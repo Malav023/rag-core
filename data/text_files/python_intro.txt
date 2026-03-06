@@ -1,0 +1,6 @@
+Python Programming Introduction 
+    Python is a popular, high-level, general-purpose programming language known for its simple, English-like syntax and excellent readability, which makes it a great choice for beginners. It was created by Guido van Rossum in the late 1980s and is used for a wide range of applications, including web development, data science, and automation. 
+
+Key Features
+Interpreted Language: Python is processed at runtime by an interpreter, allowing for quick prototyping and immediate execution of code line-by-line.
+Dynamically Typed: Developers do not need to declare variable types explicitly; Python determines them at runtime.
